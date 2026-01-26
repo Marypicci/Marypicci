@@ -14,30 +14,30 @@ Tenho 21 anos, sou estudante de Ciência da Computação na Universidade Federal
 
 <img 
   align="left"
-  alt="-Python-"
-  title="-Python-"
+  alt="-JavaScript-"
+  title="-JavaScript-"
   width="30px"
   style="padding-right: 10px;"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/aarch64/aarch64-original.svg"
+  src="src="https://devicon-website.vercel.app/api/javascript/original.svg""
   />
   
 <img 
   align="left"
-  alt="-Python-"
-  title="-Python-"
+  alt="-HTML-"
+  title="-HTML-"
   width="30px"
   style="padding-right: 10px;"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/aarch64/aarch64-original.svg"
+  src="src="https://devicon-website.vercel.app/api/html5/original.svg""
   />
 
 
 <img 
   align="left"
-  alt="-Python-"
-  title="-Python-"
+  alt="-CSS-"
+  title="-CSS-"
   width="30px"
   style="padding-right: 10px;"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/aarch64/aarch64-original.svg"
+  src="https://devicon-website.vercel.app/api/css3/original.svg""
   />
 
 
