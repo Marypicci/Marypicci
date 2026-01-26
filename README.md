@@ -18,7 +18,7 @@ Tenho 21 anos, sou estudante de Ciência da Computação na Universidade Federal
   title="-JavaScript-"
   width="30px"
   style="padding-right: 10px;"
-  src="src="https://devicon-website.vercel.app/api/javascript/original.svg""
+  src="https://devicon-website.vercel.app/api/javascript/original.svg"
   />
   
 <img 
@@ -27,7 +27,7 @@ Tenho 21 anos, sou estudante de Ciência da Computação na Universidade Federal
   title="-HTML-"
   width="30px"
   style="padding-right: 10px;"
-  src="src="https://devicon-website.vercel.app/api/html5/original.svg""
+  src="https://devicon-website.vercel.app/api/html5/original.svg"
   />
 
 
@@ -37,7 +37,7 @@ Tenho 21 anos, sou estudante de Ciência da Computação na Universidade Federal
   title="-CSS-"
   width="30px"
   style="padding-right: 10px;"
-  src="https://devicon-website.vercel.app/api/css3/original.svg""
+  src="https://devicon-website.vercel.app/api/css3/original.svg"
   />
 
 
